@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "slug": "o-futuro-do-desenvolvimento-web",
+    "titulo": "O Futuro do Desenvolvimento Web",
+    "autor": "Felipe Andrade",
+    "data": "2025-04-10",
+    "descricao": "Uma análise profunda sobre as tendências que moldarão o desenvolvimento web nos próximos anos, de Web Components a AI-first interfaces.",
+    "conteudo": "O desenvolvimento web está em constante evolução. Nos últimos anos, vimos o surgimento de frameworks como Next.js, Remix e Astro que redefinaram a forma como construímos aplicações. Mas o que vem a seguir?\n\nUma das tendências mais fortes é a ascensão dos Server Components — a ideia de que componentes podem ser renderizados no servidor sem enviar JavaScript ao cliente. Isso melhora a performance, o SEO e simplifica o gerenciamento de estado.\n\nOutra tendência é a integração de inteligência artificial diretamente nos fluxos de desenvolvimento. Ferramentas como Copilot, Cursor e v0 já estão mudando como programadores escrevem código. Em breve, projetar uma interface pode ser tão simples quanto descrever o que você quer.\n\nPor fim, a Web Platform está amadurecendo. APIs nativas como View Transitions, CSS Container Queries e o Popover API estão tornando o JavaScript de terceiros cada vez menos necessário para muitos casos de uso.\n\nO futuro é promissor: mais rápido, mais acessível e mais inteligente."
+  },
+  {
+    "id": "2",
+    "slug": "entendendo-o-app-router-do-nextjs",
+    "titulo": "Entendendo o App Router do Next.js",
+    "autor": "Felipe Andrade",
+    "data": "2025-04-15",
+    "descricao": "Guia completo sobre o App Router introduzido no Next.js 13 e consolidado no Next.js 15, cobrindo Server Components, layouts e data fetching.",
+    "conteudo": "O App Router é a maior mudança na história do Next.js. Introduzido na versão 13 e consolidado na versão 15, ele muda completamente a forma como organizamos rotas, carregamos dados e pensamos sobre renderização.\n\nA principal mudança é que todos os componentes dentro da pasta app/ são Server Components por padrão. Isso significa que eles rodam no servidor, têm acesso direto a bancos de dados e APIs internas, e não enviam JavaScript desnecessário ao cliente.\n\nO sistema de layouts é outra grande novidade. Um arquivo layout.tsx envolve automaticamente todas as páginas dentro de sua pasta, permitindo criar shells persistentes sem re-renderização.\n\nPara data fetching, não usamos mais getServerSideProps ou getStaticProps. Em vez disso, fazemos fetch diretamente dentro de componentes async, e configuramos o comportamento de cache com opções como force-static, force-dynamic ou revalidate.\n\nO generateStaticParams substitui getStaticPaths para SSG — ele retorna os parâmetros que devem ser pré-renderizados em build time. Já o generateMetadata permite gerar meta tags dinâmicas por página, fundamental para SEO."
+  },
+  {
+    "id": "3",
+    "slug": "css-moderno-tecnicas-que-voce-precisa-conhecer",
+    "titulo": "CSS Moderno: Técnicas que Você Precisa Conhecer",
+    "autor": "Felipe Andrade",
+    "data": "2025-04-18",
+    "descricao": "Explore as funcionalidades modernas do CSS como Container Queries, Cascade Layers, :has() e custom properties que estão mudando o design na web.",
+    "conteudo": "O CSS evoluiu drasticamente nos últimos três anos. Muitas funcionalidades que antes exigiam JavaScript ou pré-processadores agora são nativas no browser.\n\nContainer Queries são talvez a adição mais revolucionária. Diferente das Media Queries que respondem ao tamanho da viewport, as Container Queries permitem que um componente responda ao tamanho do seu próprio contêiner pai. Isso torna componentes verdadeiramente reutilizáveis.\n\nO seletor :has() é outro divisor de águas. Chamado de 'parent selector', ele permite estilizar um elemento com base em seus filhos. Por exemplo, um card pode ter estilos diferentes quando contém uma imagem.\n\nCascade Layers (@layer) resolvem um problema antigo de especificidade. Com elas, você define explicitamente a ordem de prioridade das suas camadas de estilo, eliminando batalhas de !important.\n\nPor fim, as CSS Custom Properties (variáveis CSS) combinadas com @property agora suportam tipos, herança e animação — possibilitando transições suaves em gradientes e outras propriedades que antes não eram animáveis."
+  },
+  {
+    "id": "4",
+    "slug": "typescript-boas-praticas-para-projetos-reais",
+    "titulo": "TypeScript: Boas Práticas para Projetos Reais",
+    "autor": "Felipe Andrade",
+    "data": "2025-04-20",
+    "descricao": "Aprenda as boas práticas de TypeScript que fazem diferença em projetos reais: tipos utilitários, generics, discriminated unions e muito mais.",
+    "conteudo": "TypeScript se tornou padrão no desenvolvimento web moderno, mas simplesmente adicionar tipos ao código JavaScript não é suficiente para aproveitar seu verdadeiro poder.\n\nOs tipos utilitários built-in são subutilizados por muitos desenvolvedores. Partial<T>, Required<T>, Pick<T, K> e Omit<T, K> permitem criar novos tipos a partir de existentes sem duplicar código. Readonly<T> garante imutabilidade em tempo de compilação.\n\nGenerics são fundamentais para criar funções e componentes verdadeiramente reutilizáveis. Uma função fetchData<T> que retorna Promise<T> é infinitamente mais útil do que uma que retorna Promise<any>.\n\nDiscriminated Unions resolvem com elegância o problema de modelar estados com dados diferentes. Em vez de tipo | undefined em vários campos, você cria uma union com um campo discriminador que o TypeScript usa para narrowing automático.\n\nPor fim, evite o any a todo custo. Use unknown para dados de origem desconhecida — ele força você a fazer type narrowing antes de usar o valor, tornando o código muito mais seguro e autodocumentado."
+  }
+]
