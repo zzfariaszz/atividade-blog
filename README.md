@@ -63,7 +63,7 @@ atividade-blog/
 
 ```bash
 # 1. Clonar o repositório
-git clone https://github.com/SEU_USUARIO/atividade15-blog.git
+git clone https://github.com/zzfariasz/atividade15-blog.git
 cd atividade15-blog
 
 # 2. Instalar dependências
